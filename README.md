@@ -77,7 +77,7 @@ Si una nota o columna no está en `data/`, la plantilla muestra un aviso con enl
 
 - **Paleta:** la del sitio actual: `#156DAD` (marca), `#184F76` (menú y pie), `#1B659A` (etiquetas), blanco. Sin rojo.
 - **Logo:** en la cabecera, el logo "Presente, Diario del Sureste" (PNG con fondo transparente, `assets/logo-presente-claro.png` y `logo-presente-oscuro.png`): letras azules sobre fondo claro y blancas en modo oscuro, con la sombra naranja original. El pie conserva el SVG oficial (`assets/logo-diariopresente-blanco.svg`), incrustado en el HTML.
-- **Menú:** Inicio, Tabasco, Política, Cultura, Deportes ▾, Villahermosa, Sucesos, México, Espectáculos, Opinión y "Más ▾" (Mundo, Actualidad, Sociales, Multimedia).
+- **Menú:** Inicio, Tabasco, Política, Cultura y "Más ▾" (Deportes con Tabasco y Mundo, Villahermosa, Sucesos, México, Espectáculos, Opinión, Mundo, Actualidad, Sociales, Multimedia).
 - **Texto:** 5 niveles (88 %–150 %) que se recuerdan entre visitas; el control A− / A+ está en la nota y la columna.
 
 El detalle de cada página, la revisión de accesibilidad y la lista completa de pendientes están en [`analisis-sitio-actual.md`](analisis-sitio-actual.md) (secciones 7 a 12).

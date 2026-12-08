@@ -39,6 +39,7 @@
     .dropdown:hover .dropdown-content,.dropdown:focus-within .dropdown-content{display:block}
     .dropdown-content a{display:block;padding:10px 14px;font-size:.85rem;text-transform:none;font-weight:600}
     .dropdown-content a:hover{background:var(--navy-light);color:#fff;box-shadow:inset 3px 0 var(--brand)}
+    .dropdown-cols{left:auto;right:0;min-width:380px;columns:2;column-gap:8px}.dropdown-content a{break-inside:avoid}.dropdown-content a.sub{padding-left:28px;font-weight:400}
 
     /* Última hora */
     .breaking{border-bottom:1px solid var(--line);background:var(--deep);color:#E2EDF6}.breaking-row{display:flex;align-items:center;min-height:42px;overflow:hidden}
@@ -136,13 +137,12 @@
     :focus-visible{outline:3px solid var(--brand);outline-offset:3px}
 
     @media(max-width:1100px){.nav-row{font-size:.76rem;gap:2px}.nav a{padding:.5rem .5rem}}
-    @media(min-width:901px) and (max-width:960px){.nav-row>a,.nav-row>.dropdown>a{padding:.5rem .32rem}}
     @media(min-width:901px) and (max-width:1060px){.lead-grid{grid-template-columns:minmax(0,1fr)}.side-list{grid-template-columns:repeat(3,1fr)}.side-list .side-story:nth-of-type(n+4){display:none}.side-story{display:block}.side-story .media{margin-bottom:10px}}
     @media(max-width:900px){
       .masthead-row{grid-template-columns:auto 1fr auto;min-height:82px}.weather{display:none}.menu-btn{display:grid}
       .nav-row{display:none;flex-direction:column;align-items:stretch;padding:8px 0 14px;gap:0}.nav-row.open{display:flex}
       .nav a{padding:.8rem .5rem;border-radius:0;border-bottom:1px solid #1d3c63}
-      .dropdown{display:block}.dropdown>a{display:block}.dropdown-content{display:block;position:static;background:transparent;border:0;box-shadow:none;padding:0 0 0 12px}
+      .dropdown{display:block}.dropdown>a{display:block}.dropdown-content{display:block;position:static;background:transparent;border:0;box-shadow:none;padding:0 0 0 12px}.dropdown-cols{min-width:0;columns:1}
       .lead-grid,.content-grid{grid-template-columns:minmax(0,1fr)}.side-list{grid-template-columns:repeat(3,1fr)}.side-list .side-story:nth-of-type(n+4){display:none}.side-story{display:block}.side-story .media{margin-bottom:10px}
       .sticky{position:static}.sidebar{grid-template-columns:minmax(0,1fr)}.sticky{grid-template-columns:repeat(2,1fr)}
       .opinion{grid-template-columns:repeat(2,1fr)}.video-strip{grid-template-columns:1fr 1fr}
