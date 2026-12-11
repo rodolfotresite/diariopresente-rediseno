@@ -144,10 +144,10 @@ const DATA=window.SECCIONES||{};
 const ID=(()=>{const v=new URLSearchParams(location.search).get('id')||'470434';return /^\d{4,8}$/.test(v)?v:'470434'})();
 const secUrl=s=>s==='tabasco'?'seccion.html':'seccion.html?s='+s;
 const TICK=[
-  ['Gobierno del Pueblo de Tabasco cumple compromiso con la rehabilitación integral del Parque Museo La Venta','nota.html'],
-  ['Nuevas condiciones para visas H-1B en Estados Unidos','/mundo/medidas-migratorias-de-trump-revocacion-de-visas/470436'],
-  ['Selena Gomez comparte su experiencia dejando el vapeo','/espectaculos/selena-gomez-deja-el-vapeo-y-habla-sobre-su-voz/470435'],
-  ['Incendio en plataforma Abkatún-H: Pemex despliega protocolos de seguridad','/sucesos/incendio-en-plataforma-abkatun-h-pemex-activa-protocolos/470340']
+  ['¡Por la gloria o el bicampeonato!','/deportes/cruz-azul-y-chivas-en-la-final-apertura-2026-horarios-y-transmision/475956'],
+  ['Detienen a madre e hijo por presunto ataque contra peregrinos','/sucesos/dia-de-la-virgen-de-guadalupe-2023-intento-asalto-peregrinos-puebla/475955'],
+  ['Ciberataque a Nestlé en 2026 compromete información sensible de la compañía','/actualidad/hackers-emperador-nestle-exigen-rescate-tras-ciberataque-2026/475939'],
+  ['Intentan asaltar a fieles que viajaron a la Basílica de Guadalupe','/mexico/asalto-a-peregrinos-puebla-durante-dia-de-la-virgen-de-guadalupe/475932']
 ];
 const tk=TICK.map(a=>`<a href="${a[1]}">${esc(a[0])}</a>`).join('');
 $('tickerTrack').innerHTML=tk+tk;

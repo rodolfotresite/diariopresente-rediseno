@@ -157,33 +157,33 @@
 
 <dialog id="searchDialog"><div class="search-box"><button class="close" id="closeSearch" aria-label="Cerrar">×</button><h2>Buscar noticias</h2><form class="search-line"><label class="sr-only" for="query">Buscar</label><input id="query" type="search" placeholder="Escribe una palabra o tema…" autofocus><button class="btn">Buscar</button></form></div></dialog>
 <script>
-/* Columnas reales de diariopresente.mx/opinion (20-oct-2026). Cada una: [ruta, columna, titular, autor, fecha] */
+/* Columnas reales de diariopresente.mx/opinion (10-dic-2026). Cada una: [ruta, columna, titular, autor, fecha] */
 const TODAY=[
-  ['escala-critica/470258','Escala Crítica','Presupuesto federal y deuda contratada: ¿a inversión, o a gasto corriente?, interrogantes','Víctor M. Sámano Labastida','19/10/2026'],
-  ['como-la-ven/470257','¿Cómo la ven?','Derecho al voto','Cecilia Lavalle Torres','19/10/2026'],
-  ['aguila-o-sol/470256','Águila o Sol','Respuesta oportuna por lluvias','Kristian Antonio Cerino','19/10/2026'],
-  ['otras-formas-de-talar/470255','Otras formas de talar','La deforestación','Jorge Quiroz Casanova y Jorge Quiroz Valiente','19/10/2026'],
-  ['altar-mayor/470254','Altar Mayor','Desengaños','Vicente Peña','19/10/2026'],
-  ['cartas-del-tropico/470253','Cartas del trópico','Ahora los algoritmos votan','Juan de la Cruz','19/10/2026']
+  ['la-mananera/475877','La mañanera','En dos años los homicidios dolosos disminuyeron 51%','SIT / Redacción','10/12/2026'],
+  ['cabala/475876','Cábala','May: su elección','Daniel Castro Jiménez','10/12/2026'],
+  ['capicua/475875','Capicúa','Polarización','Carlos Sáyago Reyes','10/12/2026'],
+  ['la-defensa-de-los-derechos-humanos-en-mexico/475874','Derechos humanos','La defensa de los derechos humanos en México','Wilber Albert','10/12/2026'],
+  ['por-que-somos-sin-memoria-i/475873','México','Por qué somos sin memoria (I)','Epigmenio Ibarra','10/12/2026'],
+  ['la-verdad-contra-la-opinion-abuso-infantil/475872','Las siglas A.S.I','La verdad contra la opinión: abuso infantil','Lydia Cacho','10/12/2026']
 ];
 /* En algunas columnas el CMS invierte título y columna (p. ej. "Dependencia crítica del gas natural…" / "Estados Unidos y México"); aquí se normalizan: el tema pasa a ser el rótulo. */
 const MORE=[
-  ['cartas-del-tropico/470137','Cartas del trópico','Ecos de la democracia: el pueblo es el límite','Juan de la Cruz','17/10/2026'],
-  ['la-mananera/470136','La mañanera','Evalúan mejorar propuesta salarial a trabajadores del IMSS','SIT / Redacción','17/10/2026'],
-  ['capicua/470135','Capicúa','Del dicho al hecho','Carlos Sáyago Reyes','17/10/2026'],
-  ['dependencia-critica-del-gas-natural-estadounidense-ii/470134','Estados Unidos y México','Dependencia crítica del gas natural estadounidense (II)','Ramses Pech','17/10/2026'],
-  ['-censura-de-libros-en-eu-parte-i-/470133','Libros','Censura de libros en EU. Parte I','Lucía Melgar Palacios / CIMAC','17/10/2026'],
-  ['escala-critica/470132','Escala Crítica','Niveles de gobierno: sobre problemas sociales, caciques, afectaciones y tradiciones','Víctor M. Sámano Labastida','17/10/2026'],
-  ['agenda/470131','Agenda','´Limpia´ en las plataformas digitales, están advertidas','Patricia González','17/10/2026'],
-  ['en-defensa-del-agua/470027','En defensa del agua','Agua Limpia','Cirenia Celestino Ortega','16/10/2026'],
-  ['eden-politico/470026','Edén Político','Damián Pizá Beltrán, un tabasqueño extraordinario','Pedro Lara Hernández','16/10/2026'],
-  ['la-mananera/470025','La mañanera','Sólida, la economía mexicana','SIT / Redacción','16/10/2026'],
-  ['aguas-con-el-agua/470024','¡Aguas con el agua!','Agua Potable','Mario Cerino Madrigal','16/10/2026'],
-  ['altar-mayor/470023','Altar Mayor','Sinergia empresarial','Vicente Peña','16/10/2026'],
-  ['dependencia-critica-del-gas-natural-estadounidense-i/470022','Estados Unidos y México','Dependencia crítica del gas natural estadounidense (I)','Ramses Pech','16/10/2026'],
-  ['aguila-o-sol/470021','Águila o Sol','Enésimo rechazo para Bertruy','Kristian Antonio Cerino','16/10/2026'],
-  ['elecciones-en-brasil-lula-encrucijada-y-resistencia-sur/470020','Brasil','Elecciones en Brasil: Lula, encrucijada y resistencia Sur','Erasmo Marín Villegas','16/10/2026'],
-  ['la-mananera/469933','La mañanera','Plataformas deben eliminar contenidos de violencia','SIT / Redacción','15/10/2026']
+  ['cartas-del-tropico/475871','Cartas del trópico','Coordinaciones municipales, primeros repartos y tensiones','Juan de la Cruz','10/12/2026'],
+  ['cartas-del-tropico/475713','Cartas del trópico','Marcha por el INE y la oposición','Juan de la Cruz','09/12/2026'],
+  ['la-mananera/475712','La mañanera','"Cuento neoliberal" que el aumento salarial provocará inflación','SIT / Redacción','09/12/2026'],
+  ['altar-mayor/475711','Altar Mayor','Empleos, ¿hacia dónde vamos?','Vicente Peña','09/12/2026'],
+  ['aguila-o-sol/475710','Águila o Sol','Centro, encuesta y definición','Kristian Antonio Cerino','09/12/2026'],
+  ['integramente/475709','ÍNTEGRAmente','Peligros del uso de Marihuana en adolescentes','Dr. Emmanuel Osorio Rosales','09/12/2026'],
+  ['escala-critica/475708','Escala Crítica','4T, valoraciones políticas y lucha por el poder; base social y liderazgo','Víctor M. Sámano Labastida','09/12/2026'],
+  ['agenda/475707','Agenda','Hace historia el salario mínimo','Patricia González','09/12/2026'],
+  ['cartas-del-tropico/475566','Cartas del trópico','Tabasco, comprometido con el rescate del medio ambiente','Juan de la Cruz','08/12/2026'],
+  ['la-perspectiva-de-genero-comienza-en-casa/475565','La perspectiva de género comienza en casa','Día Internacional de las Defensoras de Derechos Humanos','por Instituto para las Mujeres en la Migración, AC IMUMI','08/12/2026'],
+  ['la-toma-del-ine--la-bastilla/475564','La toma del INE / La Bastilla','PAN, PRI y Somos','Javier Cadena Cárdenas','08/12/2026'],
+  ['defensa-del-ine-o-escaparate-politico-rumbo-al-2027/475563','Ine','Defensa del INE o escaparate político rumbo al 2027','Wilber Albert','08/12/2026'],
+  ['cabala/475562','Cábala','Osuna: consolidación en centro','Daniel Castro Jiménez','08/12/2026'],
+  ['la-mananera/475561','La mañanera','Aumentará el salario mínimo 10.5% a partir de enero','SIT / Redacción','08/12/2026'],
+  ['capicua/475560','Capicúa','Mipymes afectadas','Carlos Sáyago Reyes','08/12/2026'],
+  ['escala-critica/475416','Escala Crítica','De visitas al pasado: ética y autoridad, INE a debate y ´proporcionales mutantes´','Víctor M. Sámano Labastida','07/12/2026']
 ];
 
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
@@ -227,10 +227,10 @@ function render(){
 document.getElementById('moreBtn').addEventListener('click',render);render();
 
 const TICK=[
-  ['Gobierno del Pueblo de Tabasco cumple compromiso con la rehabilitación integral del Parque Museo La Venta','nota.html'],
-  ['Nuevas condiciones para visas H-1B en Estados Unidos','/mundo/medidas-migratorias-de-trump-revocacion-de-visas/470436'],
-  ['Selena Gomez comparte su experiencia dejando el vapeo','/espectaculos/selena-gomez-deja-el-vapeo-y-habla-sobre-su-voz/470435'],
-  ['Incendio en plataforma Abkatún-H: Pemex despliega protocolos de seguridad','/sucesos/incendio-en-plataforma-abkatun-h-pemex-activa-protocolos/470340']
+  ['¡Por la gloria o el bicampeonato!','/deportes/cruz-azul-y-chivas-en-la-final-apertura-2026-horarios-y-transmision/475956'],
+  ['Detienen a madre e hijo por presunto ataque contra peregrinos','/sucesos/dia-de-la-virgen-de-guadalupe-2023-intento-asalto-peregrinos-puebla/475955'],
+  ['Ciberataque a Nestlé en 2026 compromete información sensible de la compañía','/actualidad/hackers-emperador-nestle-exigen-rescate-tras-ciberataque-2026/475939'],
+  ['Intentan asaltar a fieles que viajaron a la Basílica de Guadalupe','/mexico/asalto-a-peregrinos-puebla-durante-dia-de-la-virgen-de-guadalupe/475932']
 ];
 const tk=TICK.map(a=>`<a href="${a[1]}">${esc(a[0])}</a>`).join('');
 document.getElementById('tickerTrack').innerHTML=tk+tk;

@@ -47,6 +47,8 @@ data/
   notas/<id>.js  Texto, foto, autor y etiquetas de cada nota (generado)
   columnas/<id>.js   Texto de cada columna de opinión (generado)
 tools/
+  fetch_home.py        Actualiza la portada (principal, laterales, última hora, bloques, multimedia, ranking)
+  fetch_opinion.py     Actualiza las listas de columnas de opinion.html
   fetch_secciones.py   Regenera data/secciones.js desde diariopresente.mx
   fetch_notas.py       Regenera data/notas/ (descarga y limpia cada nota enlazada)
   fetch_columnas.py    Regenera data/columnas/ (sin correos de los autores)
@@ -56,12 +58,14 @@ analisis-sitio-actual.md   Análisis del sitio actual, decisiones, revisión y p
 ### Actualizar los datos
 
 ```bash
+python tools/fetch_home.py        # portada: notas principales, última hora, bloques y ranking
+python tools/fetch_opinion.py     # columnas de hoy y anteriores en opinion.html
 python tools/fetch_secciones.py   # portadas de sección
 python tools/fetch_notas.py       # cada nota enlazada (usa data/secciones.js y los HTML)
 python tools/fetch_columnas.py    # columnas de opinión
 ```
 
-Descargan páginas públicas de diariopresente.mx con pausa entre peticiones. Ejecutar siempre en ese orden: las notas se buscan en lo que enlazan las secciones. Las notas se limpian con una lista blanca de etiquetas (párrafos, subtítulos, listas, citas, enlaces, imágenes y videos de YouTube).
+Descargan páginas públicas de diariopresente.mx con pausa entre peticiones. Ejecutar siempre en ese orden: las notas se buscan en lo que enlazan la portada y las secciones. Las notas y columnas que ya no aparecen en el borrador se pueden borrar de `data/`. La página de edición impresa no se actualiza con estos scripts. Las notas se limpian con una lista blanca de etiquetas (párrafos, subtítulos, listas, citas, enlaces, imágenes y videos de YouTube).
 
 ### Enlaces entre páginas
 
