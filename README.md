@@ -65,7 +65,7 @@ python tools/fetch_notas.py       # cada nota enlazada (usa data/secciones.js y 
 python tools/fetch_columnas.py    # columnas de opinión
 ```
 
-Descargan páginas públicas de diariopresente.mx con pausa entre peticiones. Ejecutar siempre en ese orden: las notas se buscan en lo que enlazan la portada y las secciones. Las notas y columnas que ya no aparecen en el borrador se pueden borrar de `data/`. La página de edición impresa no se actualiza con estos scripts. Las notas se limpian con una lista blanca de etiquetas (párrafos, subtítulos, listas, citas, enlaces, imágenes y videos de YouTube).
+Descargan páginas públicas de diariopresente.mx con pausa entre peticiones. Ejecutar siempre en ese orden: las notas se buscan en lo que enlazan la portada y las secciones. Las notas y columnas que ya no aparecen en el borrador se pueden borrar de `data/`. La página de edición impresa no se actualiza con estos scripts. Después de actualizar, cambia el `?v=AAAAMMDD` con que `index.html`, `seccion.html`, `nota.html` y `columna.html` cargan los archivos de `data/`, para que los navegadores no sirvan datos viejos guardados en caché. Las notas se limpian con una lista blanca de etiquetas (párrafos, subtítulos, listas, citas, enlaces, imágenes y videos de YouTube).
 
 ### Enlaces entre páginas
 

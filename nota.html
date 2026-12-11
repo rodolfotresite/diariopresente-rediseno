@@ -133,7 +133,7 @@
 </div></footer>
 
 <dialog id="searchDialog"><div class="search-box"><button class="close" id="closeSearch" aria-label="Cerrar">×</button><h2>Buscar noticias</h2><form class="search-line"><label class="sr-only" for="query">Buscar</label><input id="query" type="search" placeholder="Escribe una palabra o tema…" autofocus><button class="btn">Buscar</button></form></div></dialog>
-<script src="data/secciones.js"></script>
+<script src="data/secciones.js?v=20261210"></script>
 <script>
 /* Una sola plantilla para todas las notas: nota.html?id=470434. El contenido viene de data/notas/<id>.js
    (generado con tools/fetch_notas.py). Sin ?id= se muestra la nota de ejemplo. */
@@ -235,7 +235,7 @@ function pintar(n){
 }
 
 window.NOTA_CB=pintar;
-const sc=document.createElement('script');sc.src=`data/notas/${ID}.js`;sc.onerror=noEncontrada;document.head.appendChild(sc);
+const sc=document.createElement('script');sc.src=`data/notas/${ID}.js?v=20261210`;sc.onerror=noEncontrada;document.head.appendChild(sc);
 </script>
 <script src="assets/site.js"></script>
 <script src="assets/ads.js"></script>
